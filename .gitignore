@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+inventory/cluster.json
+payloads/rke2/*/rke2-images*.tar.gz
+payloads/rke2/*/rke2.linux-*.tar.gz

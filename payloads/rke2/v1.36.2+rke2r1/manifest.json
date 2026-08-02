@@ -1,0 +1,13 @@
+{
+    "product": "rke2",
+    "version": "v1.36.2+rke2r1",
+    "architecture": "amd64",
+    "operating_system": "linux",
+    "installation_method": "airgap-tarball",
+    "files": {
+      "installer": "install.sh",
+      "binary_archive": "rke2.linux-amd64.tar.gz",
+      "image_archive": "rke2-images.linux-amd64.tar.gz",
+      "checksums": "sha256sum-amd64.txt"
+    }
+  }
